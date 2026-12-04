@@ -101,7 +101,7 @@ college-top/
 
 <div align="center">
 
-**Каждая домашка — ещё один шаг вперёд.**
+**Домашки да**
 
 Автор: [@murroch](https://github.com/murroch)
 
